@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat</title>
+  <style>
+    #chat-box { border:1px solid #ccc; height:300px; overflow-y:auto; margin-bottom:10px; padding:5px; }
+    .message-left { text-align:left; background:#f0f0f0; margin:5px; padding:5px; border-radius:4px; }
+    .message-right { text-align:right; background:#d0ffd0; margin:5px; padding:5px; border-radius:4px; }
+    .system-message { text-align:center; font-style:italic; color:#666; margin:5px; }
+  </style>
+</head>
+<body>
+  <h2>Chat Room</h2>
+  <div id="chat-box"></div>
+
+  <form id="chat-form">
+    <input type="text" id="message" placeholder="Type a message..." />
+    <button type="submit">Send</button>
+  </form>
+
+  <hr>
+  <button id="joinRoomBtn">Join Room</button>
+  <input type="text" id="emailSearch" placeholder="Enter other user email" />
+
+  <div id="online-users"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>
